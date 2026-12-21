@@ -1,0 +1,18 @@
+Company Remote Work Policy
+
+Effective Date: January 1, 2025
+
+Eligibility:
+All full-time employees who have completed their probation period (90 days) are eligible for remote work.
+
+Remote Work Schedule:
+Employees may work from home up to 3 days per week. The remaining 2 days must be spent in the office for team collaboration.
+
+Equipment:
+The company provides a laptop, monitor, and ergonomic chair for home office setup. Employees are responsible for their own internet connection.
+
+Communication:
+Remote employees must be available on Slack and email during core hours (10:00 AM - 4:00 PM local time). Daily stand-up meetings are held via video call at 10:00 AM.
+
+Security:
+All remote work must be done through the company VPN. Confidential documents must not be stored on personal devices.
